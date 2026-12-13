@@ -10,11 +10,11 @@ A Windows x64 launcher for your local games. Scan folders, choose launch files, 
 
 ![RONIN home screen with the game carousel and library](assets/screenshots/home.jpg)
 
-## 0.7.5 preview
+## v.0.1.0 for Windows x64
 
 In **Discover**, choose **All genres → Free to play** to filter the catalog. Search and sorting work within the selection. Free games open a publisher website, catalog redirect or Steam listing when available.
 
-Use **Downloads** for authorized direct links and local archives. Archive extraction requires 64-bit 7-Zip. Removing a cancelled entry clears its history and leaves files on disk.
+Use **Downloads** for authorized direct links and local archives. RONIN prefers installed 7-Zip and supports standard ZIP files through Windows. Removing a cancelled entry clears its history and leaves files on disk.
 
 ## Get started
 
@@ -26,6 +26,10 @@ Press **F11** for fullscreen. Hover over the home carousel to pause it, or click
 
 ## Update a portable installation
 
-Close RONIN, including its tray instance, and back up the folder. Replace only the two executables. Keep your database, artwork, preferences and logs in place.
+Open **Settings → About** to check for signed updates. Automatic checks run hourly while RONIN is open. Choose **Restart to update** when ready. Private releases require repository access and GitHub CLI sign-in.
+
+Users of higher-numbered preview builds should install 0.1.0 manually because version numbering has restarted.
+
+For a manual update, close RONIN, including its tray instance, and back up the folder. Replace only the two executables. Keep your database, artwork, preferences and logs in place.
 
 [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [License](LICENSE.md) · [Third-party notices](THIRD-PARTY-NOTICES.md)
