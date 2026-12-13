@@ -1,0 +1,21 @@
+name: Bug report
+description: Report a reproducible problem in RONIN.
+body:
+  - type: markdown
+    attributes:
+      value: "Remove personal information and private paths. Follow SECURITY.md for vulnerabilities."
+  - type: textarea
+    attributes:
+      label: "RONIN and Windows versions"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "Steps to reproduce"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "Expected and actual behavior"
+    validations:
+      required: true

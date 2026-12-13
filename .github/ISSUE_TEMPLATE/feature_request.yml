@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest an improvement to RONIN.
+body:
+  - type: markdown
+    attributes:
+      value: "Remove personal information and private paths. Follow SECURITY.md for vulnerabilities."
+  - type: textarea
+    attributes:
+      label: "What problem are you trying to solve?"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "How should RONIN handle it?"
+    validations:
+      required: true
