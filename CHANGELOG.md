@@ -1,5 +1,10 @@
 # Changelog
 
+## v.0.1.1 for Windows x64
+
+- Speed up installation of games with thousands of small files by using one 7-Zip extraction process for compatible archives.
+- Check each file’s size and CRC before accepting the installation. Archives without all required checksums retain the previous extraction path.
+
 ## v.0.1.0 for Windows x64
 
 This release starts the 0.1 series after internal previews.
